@@ -3,7 +3,7 @@
 
 <a href="https://ibb.co/XxLWF8Yq"><img src="https://i.ibb.co/fdFXrvDs/167-sin-t-tulo-20261222191621.png" alt="167-sin-t-tulo-20261222191621" border="0"></a>
 
-　[ડꪱᜒ𝗀𐓣 𝘢𝘵𝘢](https://dark-scifacility.atabook.org/)　　—　　not sure abt my pronouns? look [𝗵𝗲𝗿𝗲!](https://en.pronouns.page/@seranoken)　　—　　[sign tree too heh..](https://colormytree.me/2026/01MAGQAZKSNEZVREEGYTGBXJ3Y)
+　[ડꪱᜒ𝗀𐓣 𝘢𝘵𝘢](https://dark-scifacility.atabook.org/)　　—　　not sure abt my pronouns? look [𝗵𝗲𝗿𝗲!](https://en.pronouns.page/@seranoken)
 
 　　taken　.　9w8 sp/sx 954 ISFP
 
