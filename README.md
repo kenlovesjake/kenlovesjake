@@ -19,6 +19,6 @@ thx for takin' a look:3
  　
  <a href="https://ibb.co/99m0NF2X"><img src="https://i.ibb.co/bgjVPSLh/167-sin-t-tulo-20261222192440.png" alt="167-sin-t-tulo-20261222192440" border="0"></a>
 
-<img width="257" height="253" alt="HRbQhhAaIAAUcsB" src="https://github.com/user-attachments/assets/4d3e4d88-7d79-4f9f-8b49-859dfd538fc8" />
+remake later<img width="1214" height="925" alt="Ha5KHYxWMAAcFL8" src="https://github.com/user-attachments/assets/27efb815-4a7c-465e-91e2-fe5818bce692" />
 
 
